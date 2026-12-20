@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.woff
+*.woff2
+*.otf
+*.ttf
+*.zip
+.env*
+.DS_Store
