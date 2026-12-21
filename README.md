@@ -5,6 +5,8 @@
 
 ## Visual identity
 
+> **For reference only.** Any other use requires prior written permission from Eighred Company, subject to the exceptions in the [EPSL](LICENSE.md).
+
 The open door and the light on the floor identify [The Project White Room](https://github.com/theprojectwhiteroom), a software initiative of [Eighred Company](https://github.com/eighred). The original room drawing is shared with the [Eighred collection](https://github.com/eighred/brand/tree/main/assets/white-room).
 
 [Identity guide](docs/identity.md) · [Türkçe rehber](docs/kimlik.md) · [Rights and permissions](LICENSE.md)
@@ -22,4 +24,4 @@ The open door and the light on the floor identify [The Project White Room](https
 
 ## Permissions
 
-The collection is public for reference. The [Eighred Private Source License 2026.12.1](LICENSE.md) applies to Eighred’s work. It grants no permission for commercial use, redistribution or representation of the project. Third-party rights and applicable legal exceptions remain in effect.
+The [Eighred Private Source License 2026.12.1](LICENSE.md) applies to Eighred’s work. Third-party materials remain subject to their own terms.

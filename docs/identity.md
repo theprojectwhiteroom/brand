@@ -2,6 +2,8 @@
 
 [Collection](../README.md) · [Türkçe](kimlik.md)
 
+> **For reference only.** Any other use requires prior written permission from Eighred Company, subject to the exceptions in the [EPSL](../LICENSE.md).
+
 Use **The Project White Room** at first mention. **White Room** is the short form. Identify Eighred Company as the parent. Unicorn and Roklio retain their own product names.
 
 ## The room
@@ -14,4 +16,4 @@ Use the supplied compact browser icons at 16–48 pixels. At larger sizes, use t
 
 The corporate type system follows [Eighred](https://github.com/eighred/brand/blob/main/docs/identity.md). The supplied wordmark uses outlined Geist lettering. Only the finished artwork is included. The backgrounds are black (#000000) and white (#FFFFFF). Keep the light from the door white.
 
-For a linked mark, use “The Project White Room” as the accessible name. When the same name already appears beside the mark, keep the image alternative empty to avoid repetition. See the [licence](../LICENSE.md) before any use.
+For a linked mark, use “The Project White Room” as the accessible name. When the same name already appears beside the mark, keep the image alternative empty to avoid repetition.

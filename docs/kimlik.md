@@ -2,6 +2,8 @@
 
 [Koleksiyon](../README.md) · [English](identity.md)
 
+> **Yalnızca inceleme amaçlıdır.** [EPSL](../LICENSE.md) kapsamındaki istisnalar dışında her türlü kullanım için Eighred Company’den önceden yazılı izin alınmalıdır.
+
 İlk kullanımda **The Project White Room**, kısa ad gerektiğinde **White Room** yazılır. Çatı şirket Eighred Company’dir. Unicorn ve Roklio kendi ürün adlarını korur.
 
 ## Oda
