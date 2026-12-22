@@ -9,9 +9,9 @@
 
 The open door and the light on the floor identify [The Project White Room](https://github.com/theprojectwhiteroom), a software initiative of [Eighred Company](https://github.com/eighred). The original room drawing is shared with the [Eighred collection](https://github.com/eighred/brand/tree/main/assets/white-room).
 
-[Identity guide](docs/identity.md) · [Türkçe rehber](docs/kimlik.md) · [Rights and permissions](LICENSE.md)
+[Identity guide](docs/identity.md) · [Rights and permissions](LICENSE.md)
 
-| Use | Artwork |
+| Placement | Artwork |
 |---|---|
 | Room | [Original SVG](marks/room.svg) · [Transparent SVG](marks/room-transparent.svg) |
 | Full name | [On dark backgrounds](marks/lockup-dark.svg) · [On light backgrounds](marks/lockup-light.svg) |
