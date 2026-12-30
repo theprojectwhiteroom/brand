@@ -7,7 +7,7 @@
 
 > **For reference only.** Any other use requires prior written permission from Eighred Company, subject to the exceptions in the [EPSL](LICENSE.md).
 
-The open door and the light on the floor identify [The Project White Room](https://github.com/theprojectwhiteroom), a software initiative of [Eighred Company](https://github.com/eighred). The original room drawing is shared with the [Eighred collection](https://github.com/eighred/brand/tree/main/assets/white-room).
+The open door and the hatched shadow on the floor identify [The Project White Room](https://github.com/theprojectwhiteroom), a software initiative of [Eighred Company](https://github.com/eighred). The original room drawing is shared with the [Eighred collection](https://github.com/eighred/brand/tree/main/assets/white-room).
 
 [Identity guide](docs/identity.md) · [Rights and permissions](LICENSE.md)
 
